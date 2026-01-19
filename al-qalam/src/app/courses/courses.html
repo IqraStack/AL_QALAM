@@ -1,0 +1,10 @@
+<section class="courses">
+  <h2>Our Courses</h2>
+  <div class="course-grid">
+    <div class="course-card" *ngFor="let course of courses">
+      <h3>{{ course.title }}</h3>
+      <p>{{ course.description }}</p>
+      <button (click)="enroll(course.title)">Enroll Now</button>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b6348" />
+  <title>Al-Qalam Islamic Academy — Quran & Islamic Learning in Bodhan</title>
+  <meta name="description" content="Al-Qalam Islamic Academy offers Tajweed, Quran classes, Da'ee training, and academic tuition in Bodhan, Telangana."/>
+  <meta name="keywords" content="Quran classes, Tajweed, Islamic academy, Bodhan" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent: #0b6348;
+      --accent-2: #136f63;
+      --muted: #6b7280;
+      --bg: #f8fafb;
+      --card: #ffffff;
+      --max-width: 1200px;
+      --transition: 250ms ease;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(180deg, #f3f9f6 0%, #fbfcfe 100%);
+      color: #0f172a;
+      line-height: 1.6;
+    }
+
+    .wrap { max-width: var(--max-width); margin: 0 auto; padding: 20px; }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(11, 99, 72, 0.1);
+    }
+
+    .logo-section { display: flex; align-items: center; gap: 12px; }
+    .logo { width: 48px; height: 48px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 1.1rem; }
+    .logo-text h1 { margin: 0; font-size: 1rem; letter-spacing: 0.5px; }
+    .logo-text p { margin: 0; font-size: 0.8rem; color: var(--muted); font-weight: 400; }
+
+    nav { display: flex; gap: 24px; align-items: center; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 600; padding: 8px 12px; border-radius: 6px; transition: var(--transition); }
+    nav a:hover, nav a.active { color: var(--accent); background: rgba(209, 240, 232, 0.5); }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, rgba(11, 99, 72, 0.95), rgba(19, 111, 99, 0.95));
+      color: #fff;
+      padding: 80px 0;
+      border-radius: 16px;
+      margin: 30px 0;
+      text-align: center;
+    }
+
+    .hero h1 { font-size: 2.4rem; margin: 0 0 16px 0; line-height: 1.2; }
+    .hero p { font-size: 1.1rem; margin: 0 0 24px 0; opacity: 0.95; max-width: 600px; margin-left: auto; margin-right: auto; }
+    
+    .btn-primary {
+      display: inline-block;
+      background: #fff;
+      color: var(--accent);
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(4, 46, 34, 0.2);
+      transition: var(--transition);
+    }
+
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 28px rgba(4, 46, 34, 0.3); }
+
+    /* Main Content */
+    section { padding: 60px 0; }
+    h2 { font-size: 1.8rem; margin: 0 0 20px 0; font-weight: 700; }
+    
+    .intro-text { color: var(--muted); font-size: 1.05rem; line-height: 1.8; margin-bottom: 32px; max-width: 700px; }
+
+    /* Programs Grid */
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .program-card {
+      background: var(--card);
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(16, 24, 40, 0.05);
+      transition: var(--transition);
+      border-left: 4px solid var(--accent);
+    }
+
+    .program-card:hover { transform: translateY(-6px); box-shadow: 0 12px 28px rgba(16, 24, 40, 0.1); }
+    .program-card h3 { margin-top: 0; font-size: 1.2rem; color: var(--accent); }
+    .program-card p { margin: 12px 0; font-size: 0.95rem; color: #4b5563; }
+
+    /* Quick Info */
+    .info-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .info-box {
+      background: var(--card);
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(16, 24, 40, 0.04);
+      text-align: center;
+    }
+
+    .info-box strong { display: block; font-size: 1.1rem; margin-bottom: 8px; color: var(--accent); }
+    .info-box p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+    /* CTA Section */
+    .cta-section {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: #fff;
+      padding: 50px;
+      border-radius: 14px;
+      text-align: center;
+      margin: 60px 0;
+    }
+
+    .cta-section h2 { color: #fff; margin-bottom: 20px; }
+    .cta-section p { margin: 0 0 24px 0; font-size: 1.05rem; }
+    
+    .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .cta-btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .cta-btn:hover { background: rgba(255, 255, 255, 0.3); }
+
+    /* Footer */
+    footer {
+      padding: 40px 0;
+      border-top: 1px solid rgba(11, 99, 72, 0.1);
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav { display: none; }
+      header { flex-direction: column; gap: 20px; }
+      .hero { padding: 50px 20px; }
+      .hero h1 { font-size: 1.8rem; }
+      .cta-buttons { flex-direction: column; }
+      .cta-btn { display: block; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="wrap">
+    <div class="logo-section">
+      <div class="logo">AQ</div>
+      <div class="logo-text">
+        <h1>Al-Qalam Academy</h1>
+        <p>Islamic Education • Bodhan</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- About Overview -->
+    <section class="wrap">
+      <h2>Welcome to Al-Qalam Academy</h2>
+      <p class="intro-text">
+        We provide authentic, high-quality Islamic education blending classical scholarship with modern teaching methods. 
+        Whether you're seeking Quranic knowledge, professional training, or academic support, we're here to guide your journey with patience and expertise.
+      </p>
+    </section>
+
+    
+    <!-- YouTube Video Section -->
+    <section class="wrap">
+      <h2>Learn More About Us</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 24px;">
+        
+        <!-- Video 1 -->
+        <div style="position: relative; width: 100%;">
+          <iframe 
+            width="100%" 
+            height="350" 
+            src="https://www.youtube.com/embed/afZjL0anchY" 
+            title="Al-Qalam Islamic Academy" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen
+            style="border-radius: 12px; box-shadow: 0 4px 12px rgba(16, 24, 40, 0.05);">
+          </iframe>
+        </div>
+
+        <!-- Video 2 -->
+        <div style="position: relative; width: 100%;">
+          <iframe 
+            width="100%" 
+            height="350" 
+            src="https://www.youtube.com/embed/8W0nJRFqeEQ?si=Y_HFfSFcU_APtcmO" 
+            title="Al-Qalam Academy - Program Overview" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen
+            style="border-radius: 12px; box-shadow: 0 4px 12px rgba(16, 24, 40, 0.05);">
+          </iframe>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Programs -->
+    <section class="wrap">
+      <h2>Our Programs</h2>
+      <div class="programs-grid">
+        <div class="program-card">
+          <h3>🕌 Tajweed & Quran</h3>
+          <p>Learn proper Quranic recitation with expert Tajweed instruction. Small classes, individual attention, and certification.</p>
+          <strong style="color: var(--muted);">Ages 6+ • Evening classes</strong>
+        </div>
+
+        <div class="program-card">
+          <h3>📣 Da'ee Training</h3>
+          <p>Empower yourself with Islamic knowledge, public speaking skills, and community leadership abilities.</p>
+          <strong style="color: var(--muted);">For ladies • Weekly sessions</strong>
+        </div>
+
+        <div class="program-card">
+          <h3>📚 Academic Tuition</h3>
+          <p>School subjects (Math, English, Science) integrated with Islamic values for balanced education.</p>
+          <strong style="color: var(--muted);">Grades 1–10 • Flexible hours</strong>
+        </div>
+
+        <div class="program-card">
+          <h3>💻 Online Classes</h3>
+          <p>Live interactive sessions from home. Perfect for those who can't attend in-person classes.</p>
+          <strong style="color: var(--muted);">All programs • Real-time learning</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Info -->
+    <section class="wrap">
+      <h2>Why Choose Us?</h2>
+      <div class="info-boxes">
+        <div class="info-box">
+          <strong>10+ Years</strong>
+          <p>Experienced, qualified teachers dedicated to your success</p>
+        </div>
+        <div class="info-box">
+          <strong>Personalized</strong>
+          <p>Individual attention in small, supportive class groups</p>
+        </div>
+        <div class="info-box">
+          <strong>Flexible</strong>
+          <p>Multiple schedules & online options to fit your needs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="wrap">
+      <div class="cta-section">
+        <h2>Ready to Begin Your Journey?</h2>
+        <p>Join hundreds of students learning authentic Islamic knowledge</p>
+        <div class="cta-buttons">
+          <a href="tel:+918712382903" class="cta-btn">📞 Call Us</a>
+          <a href="https://wa.me/918712382903" class="cta-btn">💬 WhatsApp</a>
+          <a href="/contact" class="cta-btn">📧 Get Info</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

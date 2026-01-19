@@ -1,0 +1,67 @@
+/* app.component.css or styles.css */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0a2e36;
+  color: white;
+  padding: 10px 30px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo {
+  height: 70px; /* adjust between 60–80px based on header height */
+  width: auto;
+  border-radius: 50%;
+  background-color: white; /* optional if you want contrast */
+  padding: 4px;
+}
+
+.logo-text h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+
+.logo-text h3 {
+  margin: 0;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #c3e0e5;
+}
+
+.nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #ffd700;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav {
+    margin-top: 10px;
+  }
+
+  .nav a {
+    display: inline-block;
+    margin: 5px 10px;
+  }
+}

@@ -1,0 +1,19 @@
+<!-- app.component.html -->
+<header class="header">
+  <div class="logo-container">
+    <img src="logo.png" alt="Al-Qalam Logo" class="logo" />
+    <div class="logo-text">
+      <h1>Al-Qalam Islamic Academy</h1>
+      <h3>Bodhan</h3>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="/courses" routerLinkActive="active">Courses</a>
+    <a routerLink="/islamic-content" routerLinkActive="active">Islamic Content</a>
+    <a routerLink="/contact" routerLinkActive="active">Contact Us</a>
+  </nav>
+</header>
+<main class="main-content">
+  <router-outlet></router-outlet>

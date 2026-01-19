@@ -1,0 +1,206 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:host {
+  display: block;
+  font-family: "Cairo", sans-serif;
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  position: relative;
+  height: 90vh;
+  /* background: url("assets/alqalam-bg.jpg") center/cover no-repeat; */
+  background: linear-gradient(to bottom right, #eef2ff, #e0e7ff);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.7);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #f8fafc;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  color: #e0e7ff;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background: #1e40af;
+  color: white;
+  text-decoration: none;
+  padding: 14px 36px;
+  border-radius: 40px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* ===== About Section ===== */
+.about {
+  padding: 80px 20px;
+  text-align: center;
+  background: white;
+}
+
+.about h2 {
+  font-size: 2.2rem;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #374151;
+}
+
+/* ===== Programs Section ===== */
+.programs {
+  padding: 80px 20px;
+  background: #f1f5f9;
+  text-align: center;
+}
+
+.programs h2 {
+  font-size: 2.2rem;
+  color: #1e3a8a;
+  margin-bottom: 40px;
+}
+
+.program-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.program-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  padding: 30px 25px;
+  width: 300px;
+  transition: all 0.3s ease;
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.program-card h3 {
+  color: #0f172a;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.program-card p {
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* ===== Mission Section ===== */
+.mission {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: white;
+  text-align: center;
+}
+
+.mission h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.mission p {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #e2e8f0;
+}
+
+/* ===== Contact Section ===== */
+.contact {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f8fafc;
+}
+
+.contact h2 {
+  font-size: 2rem;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  font-size: 1.05rem;
+  color: #374151;
+  margin-bottom: 10px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #1e293b;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 35px 20px;
+  font-size: 0.95rem;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .tagline {
+    font-size: 1rem;
+  }
+
+  .program-card {
+    width: 90%;
+  }
+
+  .mission h2,
+  .about h2,
+  .programs h2,
+  .contact h2 {
+    font-size: 1.8rem;
+  }
+}
